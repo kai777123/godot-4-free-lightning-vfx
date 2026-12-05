@@ -92,3 +92,8 @@ If something breaks or you have a question, leave a comment on its itch page and
   small button that opens the Full page. The addon is unchanged.
 - 1.0.1 - Links to the Full version in the README and the demo.
 - 1.0 - First release.
+
+## More free Godot 4 VFX
+
+The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
+
